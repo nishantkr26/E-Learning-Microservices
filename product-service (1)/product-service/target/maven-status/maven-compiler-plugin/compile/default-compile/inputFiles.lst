@@ -1,0 +1,8 @@
+/Users/nishantkr/Downloads/E-Learning-Microservices/product-service (1)/product-service/src/main/java/com/nishant/microservices/product_service/ProductServiceApplication.java
+/Users/nishantkr/Downloads/E-Learning-Microservices/product-service (1)/product-service/src/main/java/com/nishant/microservices/product_service/config/OpenAPIConfig.java
+/Users/nishantkr/Downloads/E-Learning-Microservices/product-service (1)/product-service/src/main/java/com/nishant/microservices/product_service/controller/ProductController.java
+/Users/nishantkr/Downloads/E-Learning-Microservices/product-service (1)/product-service/src/main/java/com/nishant/microservices/product_service/dto/ProductRequest.java
+/Users/nishantkr/Downloads/E-Learning-Microservices/product-service (1)/product-service/src/main/java/com/nishant/microservices/product_service/dto/ProductResponse.java
+/Users/nishantkr/Downloads/E-Learning-Microservices/product-service (1)/product-service/src/main/java/com/nishant/microservices/product_service/model/Product.java
+/Users/nishantkr/Downloads/E-Learning-Microservices/product-service (1)/product-service/src/main/java/com/nishant/microservices/product_service/repository/ProductRepository.java
+/Users/nishantkr/Downloads/E-Learning-Microservices/product-service (1)/product-service/src/main/java/com/nishant/microservices/product_service/services/ProductService.java
